@@ -4,6 +4,42 @@
 
 ---
 
+## Demo giao diện
+
+### Người dùng
+
+| Trang chủ | Đăng nhập |
+|---|---|
+| ![Trang chủ](docs/screenshots/user/01-trang-chu.png) | ![Đăng nhập](docs/screenshots/user/02-dang-nhap.png) |
+
+| Dashboard | Danh sách link |
+|---|---|
+| ![Dashboard](docs/screenshots/user/03-dashboard.png) | ![Danh sách link](docs/screenshots/user/04-danh-sach-link.png) |
+
+| Tạo link mới | Chỉnh sửa link |
+|---|---|
+| ![Tạo link](docs/screenshots/user/05-tao-link.png) | ![Chỉnh sửa](docs/screenshots/user/08-chinh-sua-link.png) |
+
+| Chi tiết link & thống kê | Mã QR |
+|---|---|
+| ![Chi tiết link](docs/screenshots/user/06-chi-tiet-link.png) | ![Mã QR](docs/screenshots/user/07-ma-qr.png) |
+
+### Admin
+
+| Dashboard Admin | Quản lý Link |
+|---|---|
+| ![Dashboard Admin](docs/screenshots/admin/01-dashboard-admin.png) | ![Quản lý link](docs/screenshots/admin/02-quan-ly-link.png) |
+
+| Quản lý Người dùng | Cấp quyền User |
+|---|---|
+| ![Quản lý user](docs/screenshots/admin/04-quan-ly-user.png) | ![Cấp quyền](docs/screenshots/admin/05-cap-quyen-user.png) |
+
+| Báo cáo thống kê | Chi tiết Link (Admin) |
+|---|---|
+| ![Báo cáo](docs/screenshots/admin/06-bao-cao.png) | ![Chi tiết link admin](docs/screenshots/admin/03-chi-tiet-link.png) |
+
+---
+
 ## Công nghệ sử dụng
 
 | Thành phần | Phiên bản / Công cụ |
